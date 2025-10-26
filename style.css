@@ -1,0 +1,339 @@
+* {
+    font-family: "Outfit", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+/* NAVBAR */
+
+#nav {
+    display: flex;
+    margin: 100px;
+}
+
+#logo1 {
+    text-decoration: none;
+    color: black;
+    font-size: 30px;
+
+}
+
+#para {
+    font-size: 30px;
+    font-weight: 200;
+}
+
+#links {
+    margin-left: 400px;
+    list-style: none;
+    display: flex;
+}
+
+#link {
+    text-decoration: none;
+    margin: 30px;
+    color: black;
+    font-size: 25px;
+}
+
+/* HOME PAGE */
+
+#home {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+}
+
+.img-content {
+    background-color: rgb(248, 239, 224);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* PROFILE BOX */
+
+.profile-box {
+    width: 300px;
+    background-color: rgb(236, 218, 195);
+    padding: 30px;
+    text-align: center;
+    height: 500px;
+    margin-left: 80%;
+    border-radius: 10px;
+}
+
+.profile-box img {
+    width: 300px;
+    border-radius: 50%;
+    height: 300px;
+}
+
+.profile-box h2 {
+    font-size: 30px;
+}
+
+hr {
+    background-color: blue;
+    width: 40px;
+    height: 2px;
+    margin: 5px auto;
+    border-radius: 5px;
+}
+
+.profile-box p {
+    font-size: 20px;
+}
+
+/* HOME CONTENT */
+.home-content {
+    margin: 250px 200px;
+}
+
+.home-content h1 {
+    font-size: 100px;
+}
+
+.home-content h2 {
+    font-size: 40px;
+    font-weight: 200;
+}
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+
+.btn-blue {
+    background-color: rgb(90, 90, 196);
+    color: white;
+    width: 200px;
+    height: 60px;
+    border-radius: 50px;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    line-height: 60px;
+    margin-right: 20px;
+    font-weight: 700;
+}
+
+.btn-white {
+    background-color: rgb(171, 225, 223);
+    color: rgb(72, 72, 200);
+    margin-left: 10px;
+    width: 200px;
+    height: 60px;
+    border-radius: 50px;
+    font-size: 20px;
+    text-decoration: none;
+    text-align: center;
+    line-height: 60px;
+    font-weight: 700;
+}
+
+
+/* ABOUT PAGE */
+
+#about{
+    width: 100%;
+    height: 150vh;
+    background-color: rgb(236, 218, 195) ;
+}
+
+.heading {
+    padding: 40px;
+}
+
+.heading h1{
+    font-size: 60px;
+    color: black;
+    text-align: center;
+}
+
+
+.about_container{
+    display: block;
+    justify-content: center;
+    align-items: center;
+    margin-left: 30%;
+}
+
+
+.about_details{
+    width: 800px;
+    height: 400px;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgb(192, 192, 163);
+    border-radius: 20px;
+    font-size: 20px;
+}
+
+#same{
+    text-align: left;
+    font-size: 40px;
+    color: rgb(209, 104, 104);
+    font-weight: 600;
+}
+
+.details2{
+    width: 800px;
+    height: 250px;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgb(192, 192, 163);
+    border-radius: 20px;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+.details3{
+    width: 800px;
+    height: 150px;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgb(192, 192, 163);
+    border-radius: 20px;
+    font-size: 25px;
+    margin-top: 20px;
+}
+
+/* PROJECTS */
+#project{
+    width: 100%;
+    height: 150vh;
+    background-color: rgb(236, 218, 195) ;
+}
+
+.pro1{
+    display: flex;
+    width: 950px;
+    height: 500px;
+    background-color: white;
+    padding: 30px;
+    box-shadow: 0 4px 20px rgb(192, 192, 163);
+    border-radius: 20px;
+    font-size: 25px;
+    margin-top: 20px;
+    overflow: hidden;
+
+}
+
+.pro-text{
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: left;
+}
+
+.pro-text h2 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #333;
+}
+
+.pro-text p {
+  margin-bottom: 10px;
+  color: #555;
+  text-align: justify;
+  margin-right: 20px;
+}
+
+.pro-image {
+  width: 45%;
+  height: 100%;
+}
+
+.pro-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  
+}
+
+/* CONTACT PAGE */
+#contact{
+    width: 100%;
+    height: 80vh;
+    background-color: rgb(236, 218, 195) ;
+}
+
+.information{
+    margin-left: 40%;
+}
+
+.info_box{
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.info_box span{
+    margin-left: 20px;
+    font-weight: 700;
+    color: rgb(91, 87, 87);
+}
+
+.contacts_containers{
+    margin-top: 90px;
+    display: flex;
+    justify-content: center;
+    font-size: 40px;
+
+}
+
+.icons{
+    width: 50px;
+    height: 50px;
+    margin: 0px 20px;
+    /* border: 1px solid red; */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: orange; */
+
+}
+
+.icons i{
+    color: black;
+}
+
+.icons:hover{
+    background-image: linear-gradient(to top right,rgb(222, 181, 103),rgb(215, 111, 25));
+    animation: shake 2s;
+}
+
+
+@keyframes shake{
+    10%{
+        transform: rotate(15deg);
+    }
+    20%{
+        transform: rotate(-15deg);
+    }
+    30%{
+        transform: rotate(15deg);
+    }
+    40%{
+        transform: rotate(-15deg);
+    }
+}
+
+#cop{
+    margin: 4%;
+    font-size: 23px;
+}
+
+
+
+
+
+
